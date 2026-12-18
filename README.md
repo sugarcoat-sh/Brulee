@@ -20,6 +20,6 @@ The sample vault uses fictional accounts and randomly generated demo OTP keys. T
 
 ## GitHub Pages
 
-Choose **GitHub Actions** as the Pages source. Set the Actions repository variable `VITE_BASE_API_URL` to the public HTTPS sync API origin. The workflow detects the Pages base path, builds on pushes to main and supports manual runs. Only the web build in `dist` is deployed.
+Choose **GitHub Actions** as the Pages source. Set `VITE_BASE_API_URL` in the main environment or Actions repository variables to the public HTTPS sync API origin. The workflow detects the Pages base path, builds on pushes to main and supports manual runs. Only the web build in `dist` is deployed.
 
 Optional repository variables `VITE_ANDROID_APP_URL`, `VITE_IOS_APP_URL` and `VITE_EXTENSION_URL` provide download links. Leave them unset to use the FAQ. Rerun the workflow after changing build variables. All client URLs are public.
