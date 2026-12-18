@@ -63,9 +63,12 @@ const apkType = (): Plugin => ({
 // The client signs the original Host header. Preserve it during local proxying.
 const proxy = { '/v1': { target: process.env.BRULEE_API ?? 'http://127.0.0.1:3000', changeOrigin: false } }
 
+// GitHub Pages returns the project path or an empty path for a root domain.
+const webBase = (process.env.PAGES_BASE_PATH ?? '').replace(/\/+$/, '') + '/'
+
 export default defineConfig(({ mode }) => ({
   // The extension loads from chrome-extension://<id>/index.html: relative paths.
-  base: mode === 'extension' ? './' : '/',
+  base: mode === 'extension' ? './' : webBase,
   build: {
     target: 'es2022',
     rollupOptions: { input: { main: fileURLToPath(new URL('./index.html', import.meta.url)), faq: fileURLToPath(new URL('./faq.html', import.meta.url)) } },
@@ -84,7 +87,7 @@ export default defineConfig(({ mode }) => ({
       manifestFilename: 'app.webmanifest',
       includeAssets: ['apple-touch-icon.png', 'apple-touch-icon-precomposed.png'],
       manifest: {
-        id: '/',
+        id: webBase,
         name: 'Brulee',
         short_name: 'Brulee',
         description: 'Stateless password, 2FA and passkey manager. Local-first, end-to-end encrypted sync.',
@@ -92,27 +95,27 @@ export default defineConfig(({ mode }) => ({
         background_color: '#09090b',
         display: 'standalone',
         orientation: 'any',
-        start_url: '/',
-        scope: '/',
+        start_url: webBase,
+        scope: webBase,
         categories: ['security', 'productivity', 'utilities'],
         icons: [
-          { src: '/icons/brulee-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
-          { src: '/icons/brulee-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
-          { src: '/icons/brulee-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+          { src: webBase + 'icons/brulee-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
+          { src: webBase + 'icons/brulee-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
+          { src: webBase + 'icons/brulee-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
           // PNG only: iOS can't use an SVG home-screen icon, and a sizes:"any"
           // SVG can win its size comparison, leaving the letter placeholder.
-          { src: '/icons/brulee-touch-180.png', sizes: '180x180', type: 'image/png', purpose: 'any' },
+          { src: webBase + 'icons/brulee-touch-180.png', sizes: '180x180', type: 'image/png', purpose: 'any' },
         ],
         shortcuts: [
-          { name: 'New service', url: '/?action=new', icons: [{ src: '/icons/brulee-192.png', sizes: '192x192' }] },
+          { name: 'New service', url: webBase + '?action=new', icons: [{ src: webBase + 'icons/brulee-192.png', sizes: '192x192' }] },
         ],
       },
       workbox: {
         // The whole app shell is precached: the vault must open with no network.
         globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
-        navigateFallback: '/index.html',
+        navigateFallback: webBase + 'index.html',
         // Downloads (the Android APK) are real files, not app routes.
-        navigateFallbackDenylist: [/^\/faq\.html/, /^\/downloads\//],
+        navigateFallbackDenylist: [/\/faq\.html(?:\?|$)/, /\/downloads\//],
         cleanupOutdatedCaches: true,
       },
       devOptions: { enabled: false },
