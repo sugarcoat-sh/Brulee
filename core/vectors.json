@@ -1,0 +1,1019 @@
+{
+  "legacy": [
+    {
+      "master": "correct horse battery staple",
+      "service": "google",
+      "password": "z33673cd4H7ce0f!"
+    },
+    {
+      "master": "correct horse battery staple",
+      "service": "GitHub",
+      "password": "z3a674444H9fde7!"
+    },
+    {
+      "master": "correct horse battery staple",
+      "service": " github.com ",
+      "password": "z10372d05H665fb!"
+    },
+    {
+      "master": "Summer2024!",
+      "service": "google",
+      "password": "z9ed74416H66ef9!"
+    },
+    {
+      "master": "Summer2024!",
+      "service": "GitHub",
+      "password": "zc1e7fc60Hb7fe3!"
+    },
+    {
+      "master": "Summer2024!",
+      "service": " github.com ",
+      "password": "z95277621H01f73!"
+    },
+    {
+      "master": "pässwörd 🔑 ünïcode",
+      "service": "google",
+      "password": "z86d70d6cH09892!"
+    },
+    {
+      "master": "pässwörd 🔑 ünïcode",
+      "service": "GitHub",
+      "password": "z0fc77521Hfeb3a!"
+    },
+    {
+      "master": "pässwörd 🔑 ünïcode",
+      "service": " github.com ",
+      "password": "zfcc7b733H25017!"
+    },
+    {
+      "master": "",
+      "service": "google",
+      "password": "z2007cfc7H47692!"
+    },
+    {
+      "master": "",
+      "service": "GitHub",
+      "password": "zbbc7c897H8d859!"
+    },
+    {
+      "master": "",
+      "service": " github.com ",
+      "password": "z2ab77664Hfad27!"
+    }
+  ],
+  "v1": [
+    {
+      "master": "correct horse battery staple",
+      "username": "Alice ",
+      "I": "1ac4c17024ff96d8e203c3d42ce7ee396b98f9408a525a73790199d71c799be6",
+      "publicKey": "9f765c921236ddcb9df22fe0ce2064f1f5746f49df29ee9cf64f0b59bfbb1652",
+      "remoteKey": "4bacdf5712e4419bf215baee67f3eafdfbe1a7206049300ba8c7ded41a26740f",
+      "keyCheck": "PILsz7KLN8glZIQlnzEWHNpywm3bMU7Vsn/RZCnguMc=",
+      "fingerprint": [
+        {
+          "glyph": 7,
+          "hue": 7
+        },
+        {
+          "glyph": 5,
+          "hue": 3
+        },
+        {
+          "glyph": 3,
+          "hue": 6
+        },
+        {
+          "glyph": 7,
+          "hue": 6
+        }
+      ],
+      "secretKey": {
+        "scope": "svc_1/otp_1",
+        "key": "344fc52c762f539d4e29aae7e3273289e64b507e2fc17605c396b1c74f785815"
+      },
+      "requestSignature": "558d450f1821a44e5e5fee9197b80e856ea9046bff50adf3ce040661daaceacd0b6ac635ee1b190091c8b14badfc1e74fdd7bb47ce02cdc1e982df445cac7200",
+      "passwords": [
+        {
+          "service": "google",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 1
+          },
+          "password": "XTL6YG8ZvRTF4E9j4ZK7"
+        },
+        {
+          "service": "google",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 2
+          },
+          "password": "3V7BhgpVavmASyRXnTJJ"
+        },
+        {
+          "service": "google",
+          "rule": {
+            "preset": "base58",
+            "length": 32,
+            "counter": 1
+          },
+          "password": "cdovf1MCke3R7db2xn7yiH8xVxfkqNQE"
+        },
+        {
+          "service": "google",
+          "rule": {
+            "preset": "symbols",
+            "length": 16,
+            "counter": 1
+          },
+          "password": "dEis%+_$7#wLRryD"
+        },
+        {
+          "service": "google",
+          "rule": {
+            "preset": "symbols",
+            "length": 24,
+            "counter": 3
+          },
+          "password": "siqu&BK@s^W8W&uwYH9MUdEQ"
+        },
+        {
+          "service": "google",
+          "rule": {
+            "preset": "pin",
+            "length": 6,
+            "counter": 1
+          },
+          "password": "041364"
+        },
+        {
+          "service": "GitHub",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 1
+          },
+          "password": "7pkDQ3nRrvjmzvVhtuKs"
+        },
+        {
+          "service": "GitHub",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 2
+          },
+          "password": "Cp7nJ8CEGk6fJjEW5jBx"
+        },
+        {
+          "service": "GitHub",
+          "rule": {
+            "preset": "base58",
+            "length": 32,
+            "counter": 1
+          },
+          "password": "gr3S1FHu9ReXrKuKFmD3SmXTGbKTN8cM"
+        },
+        {
+          "service": "GitHub",
+          "rule": {
+            "preset": "symbols",
+            "length": 16,
+            "counter": 1
+          },
+          "password": "g-dm@-w7X#oGn+=N"
+        },
+        {
+          "service": "GitHub",
+          "rule": {
+            "preset": "symbols",
+            "length": 24,
+            "counter": 3
+          },
+          "password": "ojU+!Z9jnxdJrzPd3w3uaYrC"
+        },
+        {
+          "service": "GitHub",
+          "rule": {
+            "preset": "pin",
+            "length": 6,
+            "counter": 1
+          },
+          "password": "665784"
+        },
+        {
+          "service": " github.com ",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 1
+          },
+          "password": "c6ij2v1aewkphtVU2uvv"
+        },
+        {
+          "service": " github.com ",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 2
+          },
+          "password": "Bko7bzDRfdRrSmvjtE63"
+        },
+        {
+          "service": " github.com ",
+          "rule": {
+            "preset": "base58",
+            "length": 32,
+            "counter": 1
+          },
+          "password": "LfDXMLirGwC96k3N69yWcf6KixzVXJJG"
+        },
+        {
+          "service": " github.com ",
+          "rule": {
+            "preset": "symbols",
+            "length": 16,
+            "counter": 1
+          },
+          "password": "dzC*SzftH!Qkk2AS"
+        },
+        {
+          "service": " github.com ",
+          "rule": {
+            "preset": "symbols",
+            "length": 24,
+            "counter": 3
+          },
+          "password": "&oz3wMi3wgK?*FxpuMYrGE2c"
+        },
+        {
+          "service": " github.com ",
+          "rule": {
+            "preset": "pin",
+            "length": 6,
+            "counter": 1
+          },
+          "password": "106057"
+        },
+        {
+          "service": "accounts.google.com",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 1
+          },
+          "password": "3neQYhu7e1dPRpGT3Cz7"
+        },
+        {
+          "service": "accounts.google.com",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 2
+          },
+          "password": "iDtbjDnvawSPYiRQ9DqC"
+        },
+        {
+          "service": "accounts.google.com",
+          "rule": {
+            "preset": "base58",
+            "length": 32,
+            "counter": 1
+          },
+          "password": "qTutxqXXV8jfL6Dun1yJgzgyP5Ei57Xv"
+        },
+        {
+          "service": "accounts.google.com",
+          "rule": {
+            "preset": "symbols",
+            "length": 16,
+            "counter": 1
+          },
+          "password": "*Hb5k2@!@t-W4&KU"
+        },
+        {
+          "service": "accounts.google.com",
+          "rule": {
+            "preset": "symbols",
+            "length": 24,
+            "counter": 3
+          },
+          "password": "+H2UyB&e9-MWX4nBSVNJ8464"
+        },
+        {
+          "service": "accounts.google.com",
+          "rule": {
+            "preset": "pin",
+            "length": 6,
+            "counter": 1
+          },
+          "password": "833304"
+        },
+        {
+          "service": "ünïcode.example",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 1
+          },
+          "password": "FNVhAEv1qUqQWGziDGi5"
+        },
+        {
+          "service": "ünïcode.example",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 2
+          },
+          "password": "Mx1xZYaAx5NkRZunyinF"
+        },
+        {
+          "service": "ünïcode.example",
+          "rule": {
+            "preset": "base58",
+            "length": 32,
+            "counter": 1
+          },
+          "password": "RPLqkAGBxyN13cKMEcpiaLnb8rq97fxw"
+        },
+        {
+          "service": "ünïcode.example",
+          "rule": {
+            "preset": "symbols",
+            "length": 16,
+            "counter": 1
+          },
+          "password": "eidVB7i*jyYRov4u"
+        },
+        {
+          "service": "ünïcode.example",
+          "rule": {
+            "preset": "symbols",
+            "length": 24,
+            "counter": 3
+          },
+          "password": "&xePTt*nrh@Z9o%7fD5L5%Nx"
+        },
+        {
+          "service": "ünïcode.example",
+          "rule": {
+            "preset": "pin",
+            "length": 6,
+            "counter": 1
+          },
+          "password": "285671"
+        }
+      ]
+    },
+    {
+      "master": "Summer2024!",
+      "username": "Alice ",
+      "I": "75857be97dde75557a7e212466432e261aeb8bee44943dc99810b452cc327e68",
+      "publicKey": "e85a91a6c3c41bdd0ee0120dc78355cf4bf9255e12a8373e01ef7bbbb07048a3",
+      "remoteKey": "7d3fac1a4ccd1d6300065e08558df921049054acb9ef95dbe3beca9ea8a5b458",
+      "keyCheck": "B+bUXdNegljE/8aFdufaKclVtS1qVr36qzoZOeeFYqQ=",
+      "fingerprint": [
+        {
+          "glyph": 7,
+          "hue": 1
+        },
+        {
+          "glyph": 5,
+          "hue": 2
+        },
+        {
+          "glyph": 7,
+          "hue": 0
+        },
+        {
+          "glyph": 7,
+          "hue": 0
+        }
+      ],
+      "secretKey": {
+        "scope": "svc_1/otp_1",
+        "key": "d057776107653eb0847d37532efaa0ca833c86eaf218717143cbf6e4ca4dc852"
+      },
+      "requestSignature": "3aed182c1c6d86cec622c2bffd3efe4a83e1734ede07e3d5793c75a687765d1d5d5dbbe620432a8c59852b470b5033bc87d96143116d58de08d4d2295bf5e00c",
+      "passwords": [
+        {
+          "service": "google",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 1
+          },
+          "password": "CyVmE5jzkfXEjemFmGVo"
+        },
+        {
+          "service": "google",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 2
+          },
+          "password": "R3aCcvPiBghpHbQtN7Re"
+        },
+        {
+          "service": "google",
+          "rule": {
+            "preset": "base58",
+            "length": 32,
+            "counter": 1
+          },
+          "password": "Ejnqt6D21nF23WSkSigSRnimNgd4hSms"
+        },
+        {
+          "service": "google",
+          "rule": {
+            "preset": "symbols",
+            "length": 16,
+            "counter": 1
+          },
+          "password": "YzwUCew4+NJcCoL%"
+        },
+        {
+          "service": "google",
+          "rule": {
+            "preset": "symbols",
+            "length": 24,
+            "counter": 3
+          },
+          "password": "?GPGGmQN%6d#-=cg!dvSL!eG"
+        },
+        {
+          "service": "google",
+          "rule": {
+            "preset": "pin",
+            "length": 6,
+            "counter": 1
+          },
+          "password": "116426"
+        },
+        {
+          "service": "GitHub",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 1
+          },
+          "password": "fpKHgvHk1hh5TGGEZSr5"
+        },
+        {
+          "service": "GitHub",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 2
+          },
+          "password": "ag4Unz7DubkrmFmypbLE"
+        },
+        {
+          "service": "GitHub",
+          "rule": {
+            "preset": "base58",
+            "length": 32,
+            "counter": 1
+          },
+          "password": "ANmKaHi86o6LGGqtxwYFHXZUwvjNBnE2"
+        },
+        {
+          "service": "GitHub",
+          "rule": {
+            "preset": "symbols",
+            "length": 16,
+            "counter": 1
+          },
+          "password": "am41HR-Q=QF^dEZt"
+        },
+        {
+          "service": "GitHub",
+          "rule": {
+            "preset": "symbols",
+            "length": 24,
+            "counter": 3
+          },
+          "password": "SHm6o$^Ly*x1xY*1oi3QXtSG"
+        },
+        {
+          "service": "GitHub",
+          "rule": {
+            "preset": "pin",
+            "length": 6,
+            "counter": 1
+          },
+          "password": "894083"
+        },
+        {
+          "service": " github.com ",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 1
+          },
+          "password": "zRLpqpnbeDX2NziCqrVi"
+        },
+        {
+          "service": " github.com ",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 2
+          },
+          "password": "AVfRwm93umtLbZQSgcHZ"
+        },
+        {
+          "service": " github.com ",
+          "rule": {
+            "preset": "base58",
+            "length": 32,
+            "counter": 1
+          },
+          "password": "UJHFerQ4SiiYzeef8YWxAKFZgY5qHF49"
+        },
+        {
+          "service": " github.com ",
+          "rule": {
+            "preset": "symbols",
+            "length": 16,
+            "counter": 1
+          },
+          "password": "e32ZxYA$r-n9K1qU"
+        },
+        {
+          "service": " github.com ",
+          "rule": {
+            "preset": "symbols",
+            "length": 24,
+            "counter": 3
+          },
+          "password": "t=k*FyQMHKmTE%W8NY^vt^6%"
+        },
+        {
+          "service": " github.com ",
+          "rule": {
+            "preset": "pin",
+            "length": 6,
+            "counter": 1
+          },
+          "password": "105959"
+        },
+        {
+          "service": "accounts.google.com",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 1
+          },
+          "password": "a1SJ5KAmWpQ13JuBjLC6"
+        },
+        {
+          "service": "accounts.google.com",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 2
+          },
+          "password": "p5xuRZYu27TFcyNyihcD"
+        },
+        {
+          "service": "accounts.google.com",
+          "rule": {
+            "preset": "base58",
+            "length": 32,
+            "counter": 1
+          },
+          "password": "kVYwyXL7bQ33LetY8cQHWoG1bZJhDE2J"
+        },
+        {
+          "service": "accounts.google.com",
+          "rule": {
+            "preset": "symbols",
+            "length": 16,
+            "counter": 1
+          },
+          "password": "5B@nYCC=H1qZ^b2Y"
+        },
+        {
+          "service": "accounts.google.com",
+          "rule": {
+            "preset": "symbols",
+            "length": 24,
+            "counter": 3
+          },
+          "password": "^UGHbPSz&Hku_XAtLu3P%%Ej"
+        },
+        {
+          "service": "accounts.google.com",
+          "rule": {
+            "preset": "pin",
+            "length": 6,
+            "counter": 1
+          },
+          "password": "211054"
+        },
+        {
+          "service": "ünïcode.example",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 1
+          },
+          "password": "BmWaWcVYfEKqqsn1JWKh"
+        },
+        {
+          "service": "ünïcode.example",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 2
+          },
+          "password": "iB8MJt9LEjvRsDEd7y19"
+        },
+        {
+          "service": "ünïcode.example",
+          "rule": {
+            "preset": "base58",
+            "length": 32,
+            "counter": 1
+          },
+          "password": "jmxmLtVczxVZ6z5a3yrQzusWngHgUouN"
+        },
+        {
+          "service": "ünïcode.example",
+          "rule": {
+            "preset": "symbols",
+            "length": 16,
+            "counter": 1
+          },
+          "password": "GwkN!VZuEi3MEB?*"
+        },
+        {
+          "service": "ünïcode.example",
+          "rule": {
+            "preset": "symbols",
+            "length": 24,
+            "counter": 3
+          },
+          "password": "edQL?Nea^wJU7SKqTzyKmgWi"
+        },
+        {
+          "service": "ünïcode.example",
+          "rule": {
+            "preset": "pin",
+            "length": 6,
+            "counter": 1
+          },
+          "password": "514576"
+        }
+      ]
+    },
+    {
+      "master": "pässwörd 🔑 ünïcode",
+      "username": "Alice ",
+      "I": "733779346633cf7da6389e82fac0fb8a4639361a6cf26ba414381e04a1b01770",
+      "publicKey": "af2af4a3f17fb883762cb97c5b229d85d230f814635e0790708ea0afe321bf24",
+      "remoteKey": "d40ef545ddce5de024eb8bb7672b405d127b1020db6bff7b537ec4fe92d9bacb",
+      "keyCheck": "Vzkq4dIURQtq6zUONboDPdbhWQifTbrB+g3uhngaV4s=",
+      "fingerprint": [
+        {
+          "glyph": 5,
+          "hue": 1
+        },
+        {
+          "glyph": 4,
+          "hue": 6
+        },
+        {
+          "glyph": 5,
+          "hue": 0
+        },
+        {
+          "glyph": 0,
+          "hue": 6
+        }
+      ],
+      "secretKey": {
+        "scope": "svc_1/otp_1",
+        "key": "6efeb92774e85d027cca7eb19023dccfa6c3ab114d26753202d2313db3db0464"
+      },
+      "requestSignature": "7858f96f632975db3b806bd43f9aa556099ebeb35f1f1804e496391964b6bbd47abc2fbaf05193655689e8fd09744f245b3dea8098981ae0586c03222ac95e0f",
+      "passwords": [
+        {
+          "service": "google",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 1
+          },
+          "password": "EWw78qQbWA1KgX96KMvs"
+        },
+        {
+          "service": "google",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 2
+          },
+          "password": "MC6USvkYZJ7vN31yAeqq"
+        },
+        {
+          "service": "google",
+          "rule": {
+            "preset": "base58",
+            "length": 32,
+            "counter": 1
+          },
+          "password": "hxzhkdfS5L952mLXTRKjjn2GjoVBMCHJ"
+        },
+        {
+          "service": "google",
+          "rule": {
+            "preset": "symbols",
+            "length": 16,
+            "counter": 1
+          },
+          "password": "*kUiyZqAW#A2a-dG"
+        },
+        {
+          "service": "google",
+          "rule": {
+            "preset": "symbols",
+            "length": 24,
+            "counter": 3
+          },
+          "password": "D?x8vN%fH5Kze&ii=Zeb%o4w"
+        },
+        {
+          "service": "google",
+          "rule": {
+            "preset": "pin",
+            "length": 6,
+            "counter": 1
+          },
+          "password": "397196"
+        },
+        {
+          "service": "GitHub",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 1
+          },
+          "password": "Vbqemr9c8igmh3ok7pQF"
+        },
+        {
+          "service": "GitHub",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 2
+          },
+          "password": "XJYjdNRjimFH6C86Ruvn"
+        },
+        {
+          "service": "GitHub",
+          "rule": {
+            "preset": "base58",
+            "length": 32,
+            "counter": 1
+          },
+          "password": "Ms4FYUpigcG1RVV3DLEarCRiJ92KRG6T"
+        },
+        {
+          "service": "GitHub",
+          "rule": {
+            "preset": "symbols",
+            "length": 16,
+            "counter": 1
+          },
+          "password": "s=eu12bRkJQYygRe"
+        },
+        {
+          "service": "GitHub",
+          "rule": {
+            "preset": "symbols",
+            "length": 24,
+            "counter": 3
+          },
+          "password": "5opm^43%*ySgNrv1gf=pyV+L"
+        },
+        {
+          "service": "GitHub",
+          "rule": {
+            "preset": "pin",
+            "length": 6,
+            "counter": 1
+          },
+          "password": "777055"
+        },
+        {
+          "service": " github.com ",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 1
+          },
+          "password": "kVEWZ12PJWGSv2nVPJ55"
+        },
+        {
+          "service": " github.com ",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 2
+          },
+          "password": "iAmfjAHHGL4c3pyRResu"
+        },
+        {
+          "service": " github.com ",
+          "rule": {
+            "preset": "base58",
+            "length": 32,
+            "counter": 1
+          },
+          "password": "ywNz2ncp3SYrcdoKwAxvGjFxJ7rkA92D"
+        },
+        {
+          "service": " github.com ",
+          "rule": {
+            "preset": "symbols",
+            "length": 16,
+            "counter": 1
+          },
+          "password": "trC4faDxFT3jHY^C"
+        },
+        {
+          "service": " github.com ",
+          "rule": {
+            "preset": "symbols",
+            "length": 24,
+            "counter": 3
+          },
+          "password": "6JWuUY5TeWvY#WB-$S^6G!xL"
+        },
+        {
+          "service": " github.com ",
+          "rule": {
+            "preset": "pin",
+            "length": 6,
+            "counter": 1
+          },
+          "password": "970638"
+        },
+        {
+          "service": "accounts.google.com",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 1
+          },
+          "password": "owzQVi3DxtqDpg5GAbCB"
+        },
+        {
+          "service": "accounts.google.com",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 2
+          },
+          "password": "8aHdSdg4upgF1f4yRcuD"
+        },
+        {
+          "service": "accounts.google.com",
+          "rule": {
+            "preset": "base58",
+            "length": 32,
+            "counter": 1
+          },
+          "password": "TKBMPSKMS42PrATx25hQJtoC9My6RypE"
+        },
+        {
+          "service": "accounts.google.com",
+          "rule": {
+            "preset": "symbols",
+            "length": 16,
+            "counter": 1
+          },
+          "password": "ceu-@=h73HW%8wdz"
+        },
+        {
+          "service": "accounts.google.com",
+          "rule": {
+            "preset": "symbols",
+            "length": 24,
+            "counter": 3
+          },
+          "password": "6gVhVbH%3omhC3or*DKvK?j&"
+        },
+        {
+          "service": "accounts.google.com",
+          "rule": {
+            "preset": "pin",
+            "length": 6,
+            "counter": 1
+          },
+          "password": "823286"
+        },
+        {
+          "service": "ünïcode.example",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 1
+          },
+          "password": "2okfRHyjR2rCaMWEiHcp"
+        },
+        {
+          "service": "ünïcode.example",
+          "rule": {
+            "preset": "base58",
+            "length": 20,
+            "counter": 2
+          },
+          "password": "pYf5Vk4JKLCc6NH13XCj"
+        },
+        {
+          "service": "ünïcode.example",
+          "rule": {
+            "preset": "base58",
+            "length": 32,
+            "counter": 1
+          },
+          "password": "MgVmMoHvEgmN9MNn5xB99MtMfR8x5Hf5"
+        },
+        {
+          "service": "ünïcode.example",
+          "rule": {
+            "preset": "symbols",
+            "length": 16,
+            "counter": 1
+          },
+          "password": "eyf#Th37ZPchZbL8"
+        },
+        {
+          "service": "ünïcode.example",
+          "rule": {
+            "preset": "symbols",
+            "length": 24,
+            "counter": 3
+          },
+          "password": "-U+PBzwy+*HK6zgvrCkTx8vn"
+        },
+        {
+          "service": "ünïcode.example",
+          "rule": {
+            "preset": "pin",
+            "length": 6,
+            "counter": 1
+          },
+          "password": "173356"
+        }
+      ]
+    }
+  ],
+  "passkeys": [
+    {
+      "username": "Alice ",
+      "rpId": "example.com",
+      "nonce": "000102030405060708090a0b0c0d0e0f",
+      "credentialId": "01000102030405060708090a0b0c0d0e0ffa3698e57cebf5ec40863583e84e1672",
+      "publicKey": "04a27bd1d5f22fbbd28fa8cfd47e6f4e717c0673d575828423c7b61c796e457c88fbb102ce85089b1b35bf4e8343a3e6b44c30587b927093bd5b259e007307d549"
+    },
+    {
+      "username": "Alice ",
+      "rpId": "example.com",
+      "nonce": "ffeeddccbbaa99887766554433221100",
+      "credentialId": "01ffeeddccbbaa998877665544332211006208e725017a7fe65d0fe99478b5703f",
+      "publicKey": "04fe4a21d5305a11370450da3b9b353e96e0e75e1cbd64529cc1fe16fe09b6a2538491e9f795b6e7cc16c738449cfb38c2cacc19d2420842af9cac9d5bf62761e9"
+    },
+    {
+      "username": "Alice ",
+      "rpId": " Login.Example.COM ",
+      "nonce": "000102030405060708090a0b0c0d0e0f",
+      "credentialId": "01000102030405060708090a0b0c0d0e0f867b080f31394e20a0e868ec77056eb3",
+      "publicKey": "04b4000e93df131531738c3e3aa6b503cec5fefd1cd5b373356fdbe5547f0b9a77a688a2863c2d7508a95d677195e9e3e385ecf5cd2ab820d2b20b136b2391158a"
+    },
+    {
+      "username": "Alice ",
+      "rpId": " Login.Example.COM ",
+      "nonce": "ffeeddccbbaa99887766554433221100",
+      "credentialId": "01ffeeddccbbaa99887766554433221100d83bd7044f18aa909680fbe94ddaf421",
+      "publicKey": "04f6bdfe541abcabc9cf68f5a01da2d9741f24cacbde64743bfb3ff570206d20d92f38b9e51bc363a85375eb741d9831f9347b577d4eee80332dd55a84df630253"
+    },
+    {
+      "username": "Alice ",
+      "rpId": "ünïcode.example",
+      "nonce": "000102030405060708090a0b0c0d0e0f",
+      "credentialId": "01000102030405060708090a0b0c0d0e0fb20a70b87aa7c7c917995cc7bee1f067",
+      "publicKey": "04b61ec9bff3c30cbd660e4f6cdb5fa893e7a39d2a12b09984c063fde2bde5ad2d2cb48967899fcf34a2b95ff1a7b10d2198bbf5e541843160fe45437dd946158b"
+    },
+    {
+      "username": "Alice ",
+      "rpId": "ünïcode.example",
+      "nonce": "ffeeddccbbaa99887766554433221100",
+      "credentialId": "01ffeeddccbbaa998877665544332211007623eb61ca218c8c0e178fd937645f3d",
+      "publicKey": "042420a9a9959e3e63f3cf75aad5d422c5120e078e124c88c603b7cc83e9a485ab5a76e8328b153042542f54715a0106ccd3c29ded684bb6a96b709e898162ab24"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+// Pure-JVM port of core/derive.ts, shared by the app and the autofill service.
+// `scripts/android.sh :brulee-core:test` checks it against core/vectors.json.
+apply plugin: 'java-library'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+repositories {
+    google()
+    mavenCentral()
+}
+
+dependencies {
+    // Argon2id (RFC 9106, v0x13) — same output as hash-wasm.
+    api 'org.bouncycastle:bcprov-jdk18on:1.81'
+    testImplementation "junit:junit:4.13.2"
+    testImplementation 'org.json:json:20250517'
+}
+
+test {
+    systemProperty 'vectors', file('../../core/vectors.json').absolutePath
+    testLogging { events 'passed', 'failed'; exceptionFormat 'full' }
+}

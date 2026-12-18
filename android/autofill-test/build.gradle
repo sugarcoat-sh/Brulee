@@ -1,0 +1,19 @@
+// Test-only app with a native login form and a WebView login page, used to
+// exercise BruleeAutofillService in the emulator. Not shipped.
+apply plugin: 'com.android.application'
+
+android {
+    namespace = "online.brulee.autofilltest"
+    compileSdk = rootProject.ext.compileSdkVersion
+    defaultConfig {
+        applicationId "online.brulee.autofilltest"
+        minSdkVersion 26
+        targetSdkVersion rootProject.ext.targetSdkVersion
+        versionCode 1
+        versionName "1.0"
+    }
+}
+
+dependencies {
+    implementation "androidx.credentials:credentials:1.5.0"
+}

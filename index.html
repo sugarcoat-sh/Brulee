@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- One opaque PNG for every icon slot. iOS gathers all <link rel=icon>
+         candidates when adding to the Home Screen; an SVG (no fixed size) can
+         win and then fail to render, leaving a letter placeholder. -->
+    <link rel="icon" type="image/png" sizes="180x180" href="/icons/brulee-touch-180.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/brulee-touch-180.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover, interactive-widget=resizes-content" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Brulee" />
+    <!-- "default", not "black-translucent": iOS 27 draws a large blur over the top
+         of installed web apps that use translucent. Installed icons keep the
+         style they were added with, so re-add the app after changing this. -->
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="description" content="Stateless password, 2FA and passkey manager." />
+    <title>Brulee</title>
+  </head>
+  <body>
+    <!-- iOS paints the status bar from this strip's background (see style.css). -->
+    <div class="ios-status-strip" aria-hidden="true"></div>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
